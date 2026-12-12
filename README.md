@@ -4,7 +4,7 @@ Walk the real streets of Fort Kochi and Mattancherry as Pappanji, the old year, 
 
 **Play:** https://vvidyanand.github.io/street-stories/
 
-Version 0.3.0 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
+Version 0.4.0 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
 
 ## Credits
 
@@ -13,6 +13,10 @@ Version 0.3.0 · Created by Vidyanand Vijayakumar · Built with Claude by Anthro
 - Malayalam title font: Baloo Chettan 2 (SIL Open Font License).
 - Music: our own arrangements of Jingle Bells (James Lord Pierpont, 1857) and Auld Lang Syne (traditional), both in the public domain.
 - Leaderboard: [Supabase](https://supabase.com).
+
+## Privacy
+
+Your progress is saved on your own device. Your nickname and score are shown on the public leaderboard, and each game start is counted with a random device number. No email, real name or location is collected.
 
 ## Copyright
 
