@@ -1,2 +1,21 @@
-# street-stories
-A free 3D browser game: walk the real streets of Fort Kochi and Mattancherry as Pappanji, the old year, on his last day. Built with Claude. © Vidyanand Vijayakumar.
+# Street Stories: Kochi — Pappanji Edition
+
+Walk the real streets of Fort Kochi and Mattancherry as Pappanji, the old year, on his last day. Visit the landmarks, ride an auto, build your own Pappanji, and see in midnight on the beach. A free 3D game that runs in your phone or computer browser, with nothing to install.
+
+**Play:** https://vvidyanand.github.io/street-stories/
+
+Version 0.3.0 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
+
+## Credits
+
+- Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the Open Database License (ODbL).
+- 3D rendering: [three.js](https://threejs.org) (MIT License).
+- Malayalam title font: Baloo Chettan 2 (SIL Open Font License).
+- Music: our own arrangements of Jingle Bells (James Lord Pierpont, 1857) and Auld Lang Syne (traditional), both in the public domain.
+- Leaderboard: [Supabase](https://supabase.com).
+
+## Copyright
+
+© 2026 Vidyanand Vijayakumar. All rights reserved.
+
+The code, artwork, characters and text of this game may not be copied, modified or redistributed without permission. The map data, three.js, the font and the public-domain music remain under their own licences listed above.
