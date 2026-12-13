@@ -4,11 +4,12 @@ Walk the real streets of Fort Kochi and Mattancherry as Pappanji, the old year, 
 
 **Play:** https://vvidyanand.github.io/street-stories/
 
-Version 0.7.1 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
+Version 0.8.0 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
 
 ## Credits
 
 - Map data © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, available under the Open Database License (ODbL).
+- Extra building outlines from [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints), available under the Open Database License (ODbL), added where OpenStreetMap has no building.
 - 3D rendering: [three.js](https://threejs.org) (MIT License).
 - Malayalam title font: Baloo Chettan 2 (SIL Open Font License).
 - Music: our own arrangements of Jingle Bells (James Lord Pierpont, 1857) and Auld Lang Syne (traditional), both in the public domain.
