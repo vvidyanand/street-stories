@@ -4,7 +4,7 @@ Walk the real streets of Fort Kochi and Mattancherry as Pappanji, the old year, 
 
 **Play:** https://vvidyanand.github.io/street-stories/
 
-Version 0.10.2 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
+Version 0.10.3 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
 
 ## Credits
 
@@ -17,7 +17,7 @@ Version 0.10.2 · Created by Vidyanand Vijayakumar · Built with Claude by Anthr
 
 ## Privacy
 
-Your progress is saved on your own device. Your nickname and score are shown on the public leaderboard, and each game start is counted with a random device number. No email, real name or location is collected.
+Your progress and last walking checkpoint are saved on your own device. Continue from the start screen on the same device and browser. Your nickname and score are shown on the public leaderboard, and each game start is counted with a random device number. No email, real name or location is collected.
 
 ## Copyright
 
