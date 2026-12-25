@@ -4,7 +4,7 @@ Walk the real streets of Fort Kochi and Mattancherry as Pappanji, the old year, 
 
 **Play:** https://vvidyanand.github.io/street-stories/
 
-Version 0.24.3 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
+Version 0.24.4 · Created by Vidyanand Vijayakumar · Built with Claude by Anthropic
 
 ## Credits
 
